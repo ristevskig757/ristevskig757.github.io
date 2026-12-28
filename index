@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Sort Mania for Android</title>
+<style>
+body{margin:0;background:#0e1330;color:#eef0ff;font:17px/1.6 system-ui,sans-serif;text-align:center}
+header,footer{padding:48px 20px 24px}
+h1{margin:0;font-size:clamp(40px,9vw,76px);line-height:1;font-weight:900}
+h1 span{display:block;color:#ffc233}
+p{max-width:34em;margin:18px auto;color:#b9bfe0}
+.dl{display:inline-block;background:#ff9d0a;color:#2a1400;font-weight:800;font-size:20px;padding:16px 36px;border-radius:40px;text-decoration:none;box-shadow:0 6px 0 #b85f00}
+.dl:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:20px;scroll-snap-type:x mandatory}
+figure{margin:0;flex:0 0 min(70vw,240px);scroll-snap-align:center}
+figure:first-child{margin-left:auto}figure:last-child{margin-right:auto}
+img{width:100%;height:auto;border-radius:22px;border:1px solid #3a4170}
+figcaption{margin-top:8px;font-weight:700}
+</style></head><body>
+
+<header>
+  <h1>Color Sort <span>Mania</span></h1>
+  <p>Sort balls and water until each tube holds one color. Four modes, with 1,000 levels in each.</p>
+  <a class="dl" href="color-sort-mania.apk" download>Download APK (15 MB)</a>
+</header>
+
+<main class="shots">
+  <figure><img src="img/home.webp" alt="Choose a mode screen" width="780" height="1560"><figcaption>Choose a mode</figcaption></figure>
+  <figure><img src="img/classic.webp" alt="Classic Ball Sort screen" width="780" height="1560"><figcaption>Classic Ball Sort</figcaption></figure>
+  <figure><img src="img/water.webp" alt="Water Sort screen" width="780" height="1560"><figcaption>Water Sort</figcaption></figure>
+  <figure><img src="img/mystery.webp" alt="Mystery Sort screen" width="780" height="1560"><figcaption>Mystery Sort</figcaption></figure>
+  <figure><img src="img/rush.webp" alt="Time Rush screen" width="780" height="1560"><figcaption>Time Rush</figcaption></figure>
+</main>
+
+<footer>
+  <p>For Android. To install, open the downloaded file and allow installs from your browser if your phone asks. The game shows ads.</p>
+  <a class="dl" href="color-sort-mania.apk" download>Download APK</a>
+</footer>
+
+</body></html>
